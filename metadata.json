@@ -1,0 +1,6 @@
+{
+  "name": "CampusGenie",
+  "description": "One Platform. Every Campus Need. Powered by AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
